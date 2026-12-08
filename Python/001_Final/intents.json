@@ -1,3 +1,17 @@
 {
-    
+    "intents": [
+        {
+            "tag": "greeting" ,
+            "patterns": ["hi", "hello", "whats up", "greetings"] ,
+            "responses": ["Hi there! Ask me anything about the Nfl team Cleveland Browns!!" , "yo what would you like to know about the dog pound? " , "yo vax what do u wanna know about the cleveland browns?"] ,
+        }
+        {
+            "tag": "goodbye",
+            "patterns": ["bye buddy!", "cya bro", "goodbyes to you!", "have a good rest of your day",]
+            "responses"  ["see you later!", "after a while crocodile", ""]
+
+        }
+
+
+    ]
 }
