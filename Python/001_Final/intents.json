@@ -8,10 +8,19 @@
         {
             "tag": "goodbye",
             "patterns": ["bye buddy!", "cya bro", "goodbyes to you!", "have a good rest of your day",]
-            "responses"  ["see you later!", "after a while crocodile", ""]
+            "responses"  ["see you later!", "after a while crocodile", "ok bye bro", "okay have a good rest of yours too!",]
 
         }
+        {
+            "tag": "thanks",
+            "patterns": ["thank you!", "thanks for your information!", "thanks for your help!", "i really appreciate that!",],
+            "responses": ["no problem!", "anytime", "its all you man", "its the best team anyways!", "come again!",],
+        }
+        {
+            "tag": "offensive players"
 
 
+
+        }
     ]
 }
