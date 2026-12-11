@@ -2,7 +2,7 @@
     "intents": [
         {
             "tag": "greeting" ,
-            "patterns": ["hi", "hello", "whats up", "greetings"] ,
+            "patterns": ["hi", "hello", "whats up", "greetings" "yo",] ,
             "responses": ["Hi there! Ask me anything about the Nfl team Cleveland Browns!!" , "yo what would you like to know about the dog pound? " , "yo vax what do u wanna know about the cleveland browns?"] ,
         }
         {
@@ -17,10 +17,34 @@
             "responses": ["no problem!", "anytime", "its all you man", "its the best team anyways!", "come again!",],
         }
         {
-            "tag": "offensive players"
+            "tag": "tight ends",
+            "patterns": ["can you give me the tight ends", "tight ends", "give me the tight ends for this team",  "can i see some tight ends?",],
+            "responses": ["Harold Fannin Jr. (#44), Blake Whiteheart (#86)", "sure! Harold Fannin Jr. (#44), Blake Whiteheart (#86) ", "okay here are the tight ends : Harold Fannin Jr. (#44), Blake Whiteheart (#86)",],
+       
+        }
+        {
+            "tag": "wide reciever core",
+            "patterns": ["wide reciever core please", "lemme get the reciever core", "lemme get the wide outs", "lemme get the best reciever core",],
+            "responses": ["the recievers are Isaiah Bond (#0), KC Concepcion (#1), Jerry Jeudy (#3), Malachi Corley (#11), Denzel Boston (#12), Tylan Wallace (#16), Dillon Bell (#89)", "these are the recieversIsaiah Bond (#0), KC Concepcion (#1), Jerry Jeudy (#3), Malachi Corley (#11), Denzel Boston (#12), Tylan Wallace (#16), Dillon Bell (#89)", "here broIsaiah Bond (#0), KC Concepcion (#1), Jerry Jeudy (#3), Malachi Corley (#11), Denzel Boston (#12), Tylan Wallace (#16), Dillon Bell (#89)" "no problem OG Isaiah Bond (#0), KC Concepcion (#1), Jerry Jeudy (#3), Malachi Corley (#11), Denzel Boston (#12), Tylan Wallace (#16), Dillon Bell (#89)"]
 
 
 
         }
+        {
+            "tag": "",
+            "patterns": [""],
+            "responses": [""],
+        }
+        {
+            "tag": "",
+            "patterns": [""],
+            "responses": [""],
+
+
+
+
+        }
+    
+    
     ]
 }
