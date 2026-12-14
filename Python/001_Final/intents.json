@@ -13,8 +13,8 @@
         }
         {
             "tag": "thanks",
-            "patterns": ["thank you!", "thanks for your information!", "thanks for your help!", "i really appreciate that!",],
-            "responses": ["no problem!", "anytime", "its all you man", "its the best team anyways!", "come again!",],
+            "patterns": ["thank you!", "thanks for your information!", "thanks for your help!", "i really appreciate that!",]
+            "responses": ["no problem!", "anytime", "its all you man", "its the best team anyways!", "come again!",]
         }
         {
             "tag": "tight ends",
@@ -31,9 +31,9 @@
 
         }
         {
-            "tag": "",
-            "patterns": [""],
-            "responses": [""],
+            "tag": "offensive line",
+            "patterns": ["lemme get the o line", "offensive line players", "lemme get the offensive line", "offensive line roster",]
+            "responses": ["Spencer Fano, Zion Johnson, Elgton Jenkins, Austin Barber, and Tytus Howard",]
         }
         {
             "tag": "",
