@@ -1,47 +1,257 @@
 {
-    "intents": [
-        {
-            "tag": "greeting" ,
-            "patterns": ["hi", "hello", "whats up", "greetings" "yo",] ,
-            "responses": ["Hi there! Ask me anything about the Nfl team Cleveland Browns!!" , "yo what would you like to know about the dog pound? " , "yo vax what do u wanna know about the cleveland browns?"] ,
-        }
-        {
-            "tag": "goodbye",
-            "patterns": ["bye buddy!", "cya bro", "goodbyes to you!", "have a good rest of your day"],
-            "responses" : ["see you later!", "after a while crocodile", "ok bye bro", "okay have a good rest of yours too!"]
+  "intents": [
+    {
+      "tag": "greeting",
+      "patterns": [
+        "hi",
+        "hello",
+        "whats up",
+        "greetings",
+        "yo"
+      ],
+      "responses": [
+        "Hi there! Ask me anything about the Nfl team Cleveland Browns!!",
+        "yo what would you like to know about the dog pound? ",
+        "yo vax what do u wanna know about the cleveland browns?"
+      ]
+    },
+    {
+      "tag": "goodbye",
+      "patterns": [
+        "bye buddy!",
+        "cya bro",
+        "goodbyes to you!",
+        "have a good rest of your day"
+      ],
+      "responses": [
+        "see you later!",
+        "after a while crocodile",
+        "ok bye bro",
+        "okay have a good rest of yours too!"
+      ]
+    },
+    {
+      "tag": "thanks",
+      "patterns": [
+        "thank you!",
+        "thanks for your information!",
+        "thanks for your help!",
+        "i really appreciate that!"
+      ],
+      "responses": [
+        "no problem!",
+        "anytime",
+        "its all you man",
+        "its the best team anyways!",
+        "come again!"
+      ]
+    },
+    {
+      "tag": "tight ends",
+      "patterns": [
+        "can you give me the tight ends",
+        "tight ends",
+        "give me the tight ends for this team",
+        "can i see some tight ends?"
+      ],
+      "responses": [
+        "Harold Fannin Jr. (#44), Blake Whiteheart (#86)",
+        "sure! Harold Fannin Jr. (#44), Blake Whiteheart (#86) ",
+        "okay here are the tight ends : Harold Fannin Jr. (#44), Blake Whiteheart (#86)"
+      ]
+    },
+    {
+      "tag": "wide reciever core",
+      "patterns": [
+        "wide reciever core please",
+        "lemme get the reciever core",
+        "lemme get the wide outs",
+        "lemme get the best reciever core"
+      ],
+      "responses": [
+        "the recievers are Isaiah Bond (#0), KC Concepcion (#1), Jerry Jeudy (#3), Malachi Corley (#11), Denzel Boston (#12), Tylan Wallace (#16), Dillon Bell (#89)",
+        "these are the recievers: Isaiah Bond (#0), KC Concepcion (#1), Jerry Jeudy (#3), Malachi Corley (#11), Denzel Boston (#12), Tylan Wallace (#16), Dillon Bell (#89)",
+        "here bro: Isaiah Bond (#0), KC Concepcion (#1), Jerry Jeudy (#3), Malachi Corley (#11), Denzel Boston (#12), Tylan Wallace (#16), Dillon Bell (#89)",
+        "no problem OG: Isaiah Bond (#0), KC Concepcion (#1), Jerry Jeudy (#3), Malachi Corley (#11), Denzel Boston (#12), Tylan Wallace (#16), Dillon Bell (#89)"
+      ]
+    },
+    {
+      "tag": "offensive line",
+      "patterns": [
+        "lemme get the o line",
+        "offensive line players",
+        "lemme get the offensive line",
+        "offensive line roster"
+      ],
+      "responses": [
+        "Spencer Fano, Zion Johnson, Elgton Jenkins, Austin Barber, and Tytus Howard",
+        "the offensive line is Spencer Fano, Zion Johnson, Elgton Jenkins, Austin Barber, and Tytus Howard"
+      ]
+    },
+    {
+      "tag": "cornerbacks",
+      "patterns": [
+        "give me the cornerbacks for this team",
+        "cornerbacks from the browns please",
+        "cornerbacks for the browns",
+        "lemme get the lockdown corners from the browns"
+      ],
+      "responses": [
+        "Denzel Ward, Tyson Campbell, Myles Harden, Mekhi Blackmon, Noah Igbinoghene, and Toriano Pride Jr."
+      ]
+    },
+    {
+      "tag": "defensive line",
+      "patterns": [
+        "give me the defensive line for this team",
+        "defensive line",
+        "best defensive line players"
+      ],
+      "responses": [
+        "The Cleveland Browns start Jared Verse, Maliek Collins, Mason Graham, and Isaiah McGuire along the defensive line, backed up by Sam Williams, Mike Hall Jr., Sam Kamara, Adin Huntington, and Derek Barnett (with Kalia Davis on IR)."
+      ]
+    },
+    {
+      "tag": "saftey",
+      "patterns": [
+        "give me the starting safeties",
+        "give me the backup safeties",
+        "give me all of the safeties"
+      ],
+      "responses": [
+        "The starting safeties are Grant Delpit and Ronnie Hickman",
+        "The backup safeties are Emmanuel McNeil-Warren Donovan McMillon Daniel Thomas",
+        "all of the safeties are Delpit, Ronnie Hickman, Emmanuel McNeil-warren Donovan, Mcmillion, daniel thomas"
+      ]
+    },
+    {
+      "tag": "quaterbacks",
+      "patterns": [
+        "give me the qbs for the browns",
+        "give me the quaterback",
+        "starting qb please"
+      ],
+      "responses": [
+        "shedure sanders",
+        "its the best qb shedure sanders"
+      ]
+    },
+    {
+      "tag": "backup qbs",
+      "patterns": [
+        "give me the backup qbs for the browns",
+        "yo lemme get the backup qbs for the browns",
+        "backup q's bro"
+      ],
+      "responses": [
+        "Dillon Gabriel, Deshawn Watson."
+      ]
+    },
+    {
+      "tag": "backup wide receivers",
+      "patterns": [
+        "give me the backup wide receivers for the browns",
+        "who are the backup wrs for the browns",
+        "backup receivers please"
+      ],
+      "responses": [
+        "Backup wide receiver 1, Backup wide receiver 2",
+        "Here are the backup wide receivers for the Browns."
+      ]
+    },
+    {
+      "tag": "backup wrs",
+      "patterns": [
+        "yo lemme get the backup wrs",
+        "browns backup wrs",
+        "show me backup wideouts"
+      ],
+      "responses": [
+        "Backup WR 1, Backup WR 2",
+        "The backup WRs on the roster."
+      ]
+    },
+    {
+      "tag": "backup slot receivers",
+      "patterns": [
+        "who is the backup slot receiver",
+        "backup slot wr please",
+        "give me backup slot receivers"
+      ],
+      "responses": [
+        "Backup slot receiver name",
+        "Your backup slot WR option."
+      ]
+    },
+    {
+      "tag": "backup deep threats",
+      "patterns": [
+        "give me backup deep threat wrs",
+        "backup vertical receivers please",
+        "who backs up the deep receivers"
+      ],
+      "responses": [
+        "Backup deep threat WR name",
+        "Backup vertical receiver option."
+      ]
+    },
+    {
+      "tag": "backup tight ends",
+      "patterns": [
+        "give me the backup tight ends for the browns",
+        "who are the backup tes for the browns",
+        "backup tight ends please"
+      ],
+      "responses": [
+        "Backup tight end 1, Backup tight end 2",
+        "Here are the backup tight ends for the Browns."
+      ]
+    },
+    {
+      "tag": "backup tes",
+      "patterns": [
+        "yo lemme get the backup tes",
+        "browns backup tes",
+        "show me backup tight ends"
+      ],
+      "responses": [
+        "Backup TE 1, Backup TE 2",
+        "The backup TEs on the depth chart."
+      ]
+    },
+    {
+      "tag": "backup blocking tight ends",
+      "patterns": [
+        "who is the backup blocking tight end",
+        "backup blocking te please",
+        "give me backup blocking tight ends"
+      ],
+      "responses": [
+        "Backup blocking TE name",
+        "Your backup blocking tight end."
+      ]
+    },
+    {
+      "tag": "backup receiving tight ends",
+      "patterns": [
+        "give me backup receiving tight ends",
+        "backup pass catching te please",
+        "who backs up the receiving tight end"
+      ],
+      "responses": [
+        "Backup receiving TE name",
+        "Backup pass-catching tight end option."
+      ]
+    }
+    {
+      "tag": "kickers",
+      "patterns": ["give me the browns kickers please", "give me the starting kicker", "give me the kickers name"],
+      "responses": ["andre szmyt"]
 
-        }
-        {
-            "tag": "thanks",
-            "patterns": ["thank you!", "thanks for your information!", "thanks for your help!", "i really appreciate that!",]
-            "responses": ["no problem!", "anytime", "its all you man", "its the best team anyways!", "come again!",]
-        }
-        {
-            "tag": "tight ends",
-            "patterns": ["can you give me the tight ends", "tight ends", "give me the tight ends for this team",  "can i see some tight ends?",],
-            "responses": ["Harold Fannin Jr. (#44), Blake Whiteheart (#86)", "sure! Harold Fannin Jr. (#44), Blake Whiteheart (#86) ", "okay here are the tight ends : Harold Fannin Jr. (#44), Blake Whiteheart (#86)",],
-       
-        },
-        {
-            "tag": "wide reciever core",
-            "patterns": ["wide reciever core please", "lemme get the reciever core", "lemme get the wide outs", "lemme get the best reciever core"],
-            "responses": ["the recievers are Isaiah Bond (#0), KC Concepcion (#1), Jerry Jeudy (#3), Malachi Corley (#11), Denzel Boston (#12), Tylan Wallace (#16), Dillon Bell (#89)", "these are the recieversIsaiah Bond (#0), KC Concepcion (#1), Jerry Jeudy (#3), Malachi Corley (#11), Denzel Boston (#12), Tylan Wallace (#16), Dillon Bell (#89)", "here broIsaiah Bond (#0), KC Concepcion (#1), Jerry Jeudy (#3), Malachi Corley (#11), Denzel Boston (#12), Tylan Wallace (#16), Dillon Bell (#89)", "no problem OG Isaiah Bond (#0), KC Concepcion (#1), Jerry Jeudy (#3), Malachi Corley (#11), Denzel Boston (#12), Tylan Wallace (#16), Dillon Bell (#89)"]
 
 
-
-        },
-        {
-            "tag": "offensive line",
-            "patterns": ["lemme get the o line", "offensive line players", "lemme get the offensive line", "offensive line roster"],
-            "responses": ["Spencer Fano, Zion Johnson, Elgton Jenkins, Austin Barber, and Tytus Howard", "the offensive line is Spencer Fano, Zion Johnson, Elgton Jenkins, Austin Barber, and Tytus Howard,"]
-        }
-        {
-            "tag": "cornerbacks",
-            "patterns": ["give me the cornerbacks for this team", "cornerbacks from the browns please", "cornerbacks for the browns", "lemme get the lockdown corners from the browns"],
-            "responses": ["Denzel Ward, Tyson Campbell, Myles Harden, Mekhi Blackmon, Noah Igbinoghene, and Toriano Pride Jr."]
-        
-        }
-    
-    
-    ]
+    }
+  
+  
+  ]
 }
